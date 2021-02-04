@@ -65,11 +65,11 @@ Now you have a log file thats usable by the tool, keep in mind that other log fi
 ## Actual rendering
 This tool offers a lot of options for customization and tweaking, colors, sizes and backgrounds even transparencies can be managed so here you can find more information on each rendering format.
 
-[Image Rendering]()
+[Image Rendering](https://github.com/Bloodb0ne/twitch_log_renderer/wiki/Rendering-Images-and-GIFs)
 
-[Video Rendering]()
+[Video Rendering](https://github.com/Bloodb0ne/twitch_log_renderer/wiki/Rendering-Video)
 
-[HTML Rendering]()
+[HTML Rendering](https://github.com/Bloodb0ne/twitch_log_renderer/wiki/Rendering-HTML)
 
 
 

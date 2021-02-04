@@ -8,3 +8,4 @@
   * [HTML](https://github.com/Bloodb0ne/twitch_log_renderer/wiki/Rendering-HTML)
 * [Color Values]()
 * [Time\Duration Values](https://github.com/Bloodb0ne/twitch_log_renderer/wiki/Times-And-Durations)
+* [Configuration Files](https://github.com/Bloodb0ne/twitch_log_renderer/wiki/Configuration-File)

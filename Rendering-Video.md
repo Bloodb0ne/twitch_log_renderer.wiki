@@ -1,6 +1,14 @@
 # General Use
 
+```
+twitch_log_renderer video --database emotes.db --input log.json --output video.mp4 --channel someone
+```
+
 # Encoders
+All the options for encoders (--encoder) are provided by ffmpeg
+Encoders that support alpha
+prores
+qtanim
 
 # Using transparency
 
